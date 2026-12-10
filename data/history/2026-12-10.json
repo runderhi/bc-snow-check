@@ -1,0 +1,135 @@
+{
+ "generated": "2026-12-10T05:10:11.634581+00:00",
+ "resorts": [
+  {
+   "id": "revelstoke",
+   "resort": {
+    "new24": 22,
+    "new48": 34,
+    "new7d": 49,
+    "base": 104,
+    "season": 249
+   },
+   "stations": [
+    {
+     "id": "2A06P",
+     "depth": null,
+     "d24": null,
+     "d7": null,
+     "swe": 213
+    },
+    {
+     "id": "1F04P",
+     "depth": 89,
+     "d24": 5,
+     "d7": 15,
+     "swe": 240
+    }
+   ]
+  },
+  {
+   "id": "whistler",
+   "resort": {
+    "new24": 3,
+    "new48": 20,
+    "new7d": 35,
+    "base": 114,
+    "season": 182
+   },
+   "stations": [
+    {
+     "id": "1D06P",
+     "depth": 136,
+     "d24": 14,
+     "d7": 38,
+     "swe": 297
+    },
+    {
+     "id": "3A20P",
+     "depth": 27,
+     "d24": 10,
+     "d7": 18,
+     "swe": 59
+    }
+   ]
+  },
+  {
+   "id": "bigwhite",
+   "resort": {
+    "new24": 10,
+    "new7d": 23,
+    "base": 80,
+    "season": 97,
+    "updated": "December 9, 2026"
+   },
+   "stations": [
+    {
+     "id": "2F05P",
+     "depth": 42,
+     "d24": 2,
+     "d7": 17,
+     "swe": 63
+    },
+    {
+     "id": "2E07P",
+     "depth": 51,
+     "d24": 2,
+     "d7": 8,
+     "swe": 103
+    }
+   ]
+  },
+  {
+   "id": "sunpeaks",
+   "resort": {
+    "new24": 2,
+    "new48": 3,
+    "new7d": 18,
+    "base": 68
+   },
+   "stations": [
+    {
+     "id": "2F10P",
+     "depth": 64,
+     "d24": 9,
+     "d7": 14,
+     "swe": 180
+    },
+    {
+     "id": "1C32P",
+     "depth": 8,
+     "d24": 3,
+     "d7": 2,
+     "swe": 15
+    }
+   ]
+  },
+  {
+   "id": "fernie",
+   "resort": {
+    "new24": 25,
+    "new48": 25,
+    "new7d": 28,
+    "base": 56,
+    "season": 133,
+    "updated": "Dec 9, 2026"
+   },
+   "stations": [
+    {
+     "id": "2C09Q",
+     "depth": 39,
+     "d24": 7,
+     "d7": 6,
+     "swe": 90
+    },
+    {
+     "id": "2C10P",
+     "depth": 34,
+     "d24": 11,
+     "d7": 16,
+     "swe": 67
+    }
+   ]
+  }
+ ]
+}
