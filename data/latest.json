@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:35:37.845879+00:00",
+ "generated": "2026-12-16T07:05:36.402695+00:00",
  "resorts": [
   {
    "id": "revelstoke",
@@ -21,27 +21,27 @@
      "elev": 1850.0,
      "dist_km": 9,
      "depth": null,
-     "swe": 274,
-     "swe_d24": 11,
-     "swe_d7": 90,
-     "time": "2026-12-15T10:00:00+00:00",
-     "temp": -4.9,
-     "age_h": 1.6
+     "swe": 284,
+     "swe_d24": 15,
+     "swe_d7": 79,
+     "time": "2026-12-16T05:00:00+00:00",
+     "temp": -12.2,
+     "age_h": 2.1
     },
     {
      "id": "1F04P",
      "name": "Enderby",
      "elev": 1950.0,
      "dist_km": 63,
-     "depth": 100,
-     "swe": 287,
-     "swe_d24": 6,
-     "swe_d7": 72,
-     "time": "2026-12-15T10:00:00+00:00",
-     "temp": -4.7,
-     "age_h": 1.6,
-     "d24": 0,
-     "d7": 26,
+     "depth": 105,
+     "swe": 294,
+     "swe_d24": 9,
+     "swe_d7": 64,
+     "time": "2026-12-16T05:00:00+00:00",
+     "temp": -9.4,
+     "age_h": 2.1,
+     "d24": 5,
+     "d7": 21,
      "daily": {
       "2026-10-01": 2,
       "2026-10-02": 0,
@@ -118,7 +118,8 @@
       "2026-12-12": 92,
       "2026-12-13": 99,
       "2026-12-14": 103,
-      "2026-12-15": 100
+      "2026-12-15": 106,
+      "2026-12-16": 105
      }
     }
    ],
@@ -126,28 +127,28 @@
     "status": "ok",
     "region": "Badshot-Battle-Central Selkirk-Clemina-Esplanade-Goat-Gold-Jordan-Kokanee-Norns-North Monashee-North Selkirk-Retallack-Valhalla-West Purcell-Whatshan",
     "region_note": null,
-    "url": "https://avalanche.ca/forecasts/2e53a440-b241-4399-a2ae-e40020063941_62d849ec19403da79ebcc5fd0d3f7053ac570fab3a20f651c95c4e3cb70eccea",
+    "url": "https://avalanche.ca/forecasts/7781434a-bd05-4484-a9bf-000589032e29_62d849ec19403da79ebcc5fd0d3f7053ac570fab3a20f651c95c4e3cb70eccea",
     "danger": {
      "alp": "4 - High",
      "tln": "3 - Considerable",
-     "btl": "3 - Considerable"
+     "btl": "2 - Moderate"
     },
     "no_rating": false,
-    "highlights": "Avoid complex avalanche terrain, steep slopes, and overhead exposure. Buried weak layers remain primed for human triggering, while incoming weather may cause natural avalanches.",
-    "snowpack": "Approximately 60 to 100 cm of recent snow at higher elevations has buried a layer of large surface hoar. Deeper in the snowpack, a surface hoar layer buried in November sits more than 100 cm below the surface in many areas. Near the base, a widespread layer of facets with a crust persists and continues to produce large avalanches.",
-    "weather": "Monday Night Cloudy with 5 to 15 cm of snow. 50 km/h southwest ridgetop wind. Treeline temperature -5 \u00b0C. Tuesday Mostly cloudy with 4 to 5 cm of snow. 50 km/h west ridgetop wind. Treeline temperature -6 \u00b0C. Wednesday Mostly sunny. 40 km/h southwest ridgetop wind. Treeline temperature -5 \u00b0C. Thursday Mostly cloudy with 1 to 5 cm of snow. 40 km/h southwest ridgetop wind. Treeline temperature -7 \u00b0C. More details can\u2026",
-    "avalanche": "Regular avalanche activity up to size 3.5 has been reported over the past week across all aspects. These have included natural, human, and explosive triggers, along with several remotely triggered slides, all failing on various deeply buried weak layers. While activity has largely been isolated to treeline and above, expect avalanches to become more likely below treeline as more snow accumulates at lower elevations."
+    "highlights": "Avoid exposure to avalanche terrain in the wake of the storm The snowpack remains primed for human triggering of deeply buried weak layers",
+    "snowpack": "Moderate to strong southerly winds will continue to redistribute recent storm totals of 60 to 100 cm from the last week. Expect deeper deposits to be found near ridgelines, on north and east facing slopes. New snow/wind loading sits over a layer of large surface hoar. Another surface hoar layer from November sits 60-150 cm deep. Near the base of the snowpack, a widespread layer of facets with a crust persists and\u2026",
+    "weather": "Tuesday Night Clear skies. 30 km/h west ridgetop wind. Treeline temperature -10 \u00b0C. Wednesday Mostly sunny. 30 km/h southwest ridgetop wind. Treeline temperature -8 \u00b0C. Thursday Mostly cloudy. 2 to 5 cm of snow. 40 km/h southwest ridgetop wind. Treeline temperature -8 \u00b0C. Friday Mostly cloudy. 10 to 15 cm of snow. 60 km/h southwest ridgetop wind. Treeline temperature -6 \u00b0C. More details can be found in the Mountain\u2026",
+    "avalanche": "Avalanches continue to be reported this week, producing up to size 3.5 persistent slabs from natural and human triggers, including remote triggers. Slabs are failing on deeply buried weak layers, involving most of the snowpack. See photos below for examples. Natural avalanches may continue on Wednesday, and human triggering is considered almost certain."
    },
    "resort": {
-    "new24": 16,
-    "new48": 22,
-    "new7d": 78,
-    "base": 117,
-    "season": 295,
+    "new24": 10,
+    "new48": 20,
+    "new7d": 70,
+    "base": 114,
+    "season": 297,
     "status": "ok"
    },
    "agreement": "resort_higher",
-   "agreement_note": "7-day: resort 78 cm new vs station +26 cm depth"
+   "agreement_note": "7-day: resort 70 cm new vs station +21 cm depth"
   },
   {
    "id": "whistler",
@@ -168,15 +169,15 @@
      "name": "Tenquille Lake",
      "elev": 1680.0,
      "dist_km": 53,
-     "depth": 173,
-     "swe": 399,
-     "swe_d24": 30,
-     "swe_d7": 149,
-     "time": "2026-12-15T11:00:00+00:00",
-     "temp": -3.6,
-     "age_h": 0.6,
-     "d24": 21,
-     "d7": 66,
+     "depth": 171,
+     "swe": 406,
+     "swe_d24": 20,
+     "swe_d7": 134,
+     "time": "2026-12-16T06:00:00+00:00",
+     "temp": -7.0,
+     "age_h": 1.1,
+     "d24": 15,
+     "d7": 49,
      "daily": {
       "2026-10-01": 0,
       "2026-10-02": 0,
@@ -248,7 +249,8 @@
       "2026-12-12": 153,
       "2026-12-13": 152,
       "2026-12-14": 150,
-      "2026-12-15": 173
+      "2026-12-15": 174,
+      "2026-12-16": 171
      }
     },
     {
@@ -256,14 +258,14 @@
      "name": "Callaghan Creek",
      "elev": 1017.0,
      "dist_km": 14,
-     "depth": 22,
-     "swe": 65,
-     "swe_d24": 8,
-     "swe_d7": 17,
-     "time": "2026-12-15T10:00:00+00:00",
-     "temp": 0.5,
-     "age_h": 1.6,
-     "d24": -3,
+     "depth": 21,
+     "swe": 67,
+     "swe_d24": 5,
+     "swe_d7": 22,
+     "time": "2026-12-16T05:00:00+00:00",
+     "temp": -2.6,
+     "age_h": 2.1,
+     "d24": 0,
      "d7": 4,
      "daily": {
       "2026-10-01": 0,
@@ -341,7 +343,8 @@
       "2026-12-12": 16,
       "2026-12-13": 21,
       "2026-12-14": 24,
-      "2026-12-15": 22
+      "2026-12-15": 21,
+      "2026-12-16": 21
      }
     }
    ],
@@ -349,28 +352,28 @@
     "status": "ok",
     "region": "Brandywine-Garibaldi-Homathko-Powell River-Spearhead-Tantalus",
     "region_note": null,
-    "url": "https://avalanche.ca/forecasts/ac83f624-344e-494d-9359-2fba9080c24e_6832021ccd53924459d6723ac8ec1fb45577deff7f5fef50b2c8ebd0b66e671d",
+    "url": "https://avalanche.ca/forecasts/571030ab-446f-447f-a80f-3be6f390503a_6832021ccd53924459d6723ac8ec1fb45577deff7f5fef50b2c8ebd0b66e671d",
     "danger": {
-     "alp": "4 - High",
-     "tln": "3 - Considerable",
-     "btl": "2 - Moderate"
+     "alp": "3 - Considerable",
+     "tln": "2 - Moderate",
+     "btl": "1 - Low"
     },
     "no_rating": false,
-    "highlights": "Avoid avalanche terrain and give recent storm snow time to settle. Storm slabs in motion could trigger deeper layers, resulting in avalanches that could run far and wide.",
-    "snowpack": "30 to 50 cm of recent storm snow may have accumulated by early Tuesday morning. This new snow will have been distributed by strong south through west wind on to north and east facing slopes. , windward slopes will be scoured. Below treeline this new snow overlies a crust or moist snow. At treeline and above, two concerning weak layers exist: A surface hoar layer, from late November, down 50 to 70 cm 10 to 25 cm of\u2026",
-    "weather": "Monday Night Cloudy with 35 to 40 cm of new snow. 60 km/h west ridgetop wind. Treeline temperature 0 \u00b0C. Freezing level 1600 m, snow level 1000 m. Tuesday Mix of sun and clouds. 40 km/h northwest ridgetop wind. Treeline temperature -5 \u00b0C. Freezing level 900 m. Wednesday Partly cloudy with flurries. 1 to 2 cm of new snow. 40 km/h south ridgetop wind. Treeline temperature -1 \u00b0C. Freezing level 1200 m. Thursday Mostly\u2026",
-    "avalanche": "Over the past few days several size 2 to 2.5 avalanches have been triggered by skiers in the region. These avalanches have generally occurred on northerly aspects above 1900 m. Some released in the storm snow, but two of them may have released on the late November surface hoar layer or facets near the base of the snowpack."
+    "highlights": "Dial back your terrain choices as you gain elevation. Slabs are most likely to be triggered on north and east aspects in higher terrain.",
+    "snowpack": "10 to 30 cm of recent storm snow, along with strong south through west wind, has formed wind slab on north and east facing slopes. Windward slopes and ridge tops are scoured. This new snow may overlie a layer of surface hoar at treeline and a crust at lower elevations. At treeline and above, two notable weak layers exist: A surface hoar layer, from early December, down 50 to 120 cm 10 to 25 cm of facets over a crust\u2026",
+    "weather": "Tuesday Night Partly cloudy. 30 km/h southwest ridgetop wind. Treeline temperature -4 \u00b0C. Freezing level 800 m. Wednesday Mostly cloudy with 5 to 15 cm of new snow. 50 km/h south ridgetop wind. Treeline temperature -2 \u00b0C. Freezing level 1200 m, snow level 900 m. Thursday Mostly cloudy with 10 to 15 cm of new snow. 50 km/h southwest ridgetop wind. Treeline temperature -1 \u00b0C. Freezing level 1400 m, snow level 1000 m.\u2026",
+    "avalanche": "On Monday and Tuesday, numerous wind slabs were triggered by explosives and ski cutting. These avalanches were size 1 to 2. Some of these avalanches featured wide propagation, suggesting they released on buried surface hoar. Over the weekend several size 2 to 2.5 avalanches were triggered by skiers. These avalanches occurred on northerly aspects above 1900 m. Some released in the storm snow, two of them may have\u2026"
    },
    "resort": {
-    "new24": 1,
-    "new48": 4,
-    "new7d": 55,
-    "base": 125,
-    "season": 221,
+    "new24": 16,
+    "new48": 17,
+    "new7d": 54,
+    "base": 138,
+    "season": 237,
     "status": "ok"
    },
    "agreement": "close",
-   "agreement_note": "7-day: resort 55 cm new vs station +66 cm depth"
+   "agreement_note": "7-day: resort 54 cm new vs station +49 cm depth"
   },
   {
    "id": "bigwhite",
@@ -391,15 +394,15 @@
      "name": "Mission Creek",
      "elev": 1780.0,
      "dist_km": 24,
-     "depth": 51,
-     "swe": 77,
-     "swe_d24": 2,
-     "swe_d7": 17,
-     "time": "2026-12-15T10:00:00+00:00",
-     "temp": -2.5,
-     "age_h": 1.6,
-     "d24": -1,
-     "d7": 22,
+     "depth": 48,
+     "swe": 80,
+     "swe_d24": 4,
+     "swe_d7": 19,
+     "time": "2026-12-16T05:00:00+00:00",
+     "temp": -7.4,
+     "age_h": 2.1,
+     "d24": -2,
+     "d7": 9,
      "daily": {
       "2026-10-01": 0,
       "2026-10-02": 0,
@@ -476,7 +479,8 @@
       "2026-12-12": 44,
       "2026-12-13": 47,
       "2026-12-14": 50,
-      "2026-12-15": 51
+      "2026-12-15": 50,
+      "2026-12-16": 48
      }
     },
     {
@@ -484,15 +488,15 @@
      "name": "Grano Creek",
      "elev": 1870.0,
      "dist_km": 27,
-     "depth": 62,
-     "swe": 128,
+     "depth": 66,
+     "swe": 135,
      "swe_d24": 8,
      "swe_d7": 37,
-     "time": "2026-12-15T10:00:00+00:00",
-     "temp": -2.7,
-     "age_h": 1.6,
-     "d24": 1,
-     "d7": 18,
+     "time": "2026-12-16T05:00:00+00:00",
+     "temp": -8.0,
+     "age_h": 2.1,
+     "d24": 4,
+     "d7": 17,
      "daily": {
       "2026-10-01": 0,
       "2026-10-02": 0,
@@ -568,7 +572,8 @@
       "2026-12-12": 50,
       "2026-12-13": 60,
       "2026-12-14": 63,
-      "2026-12-15": 62
+      "2026-12-15": 67,
+      "2026-12-16": 66
      }
     }
    ],
@@ -576,28 +581,28 @@
     "status": "ok",
     "region": "Clearwater-North Okanagan-Rossland-Shuswap-South Okanagan",
     "region_note": null,
-    "url": "https://avalanche.ca/forecasts/496c69f8-6a01-407c-b73f-780f8e0ffd77_8f49a977bf38c41aaa4bdb0ae8124af7ab4c606a4747e9fd485bc20539d80db6",
+    "url": "https://avalanche.ca/forecasts/5fe523cb-c62d-400a-b0fa-6fbecb3817b3_8f49a977bf38c41aaa4bdb0ae8124af7ab4c606a4747e9fd485bc20539d80db6",
     "danger": {
      "alp": "2 - Moderate",
      "tln": "2 - Moderate",
      "btl": "1 - Low"
     },
     "no_rating": false,
-    "highlights": "Seek out sheltered, low angle terrain where you'll find the best and safest riding.",
-    "snowpack": "Light snowfall on Monday night will bury previously wind-affected surfaces. At upper elevations, primarily southerly winds will likely redistribute this new snow, scouring windward terrain and loading leeward features. A weak layer of either surface hoar or facets and a crust (buried in late November) exists 30 to 70 cm down from the surface. The average snowpack depth at treeline ranges from 40 to 80 cm.",
-    "weather": "Monday Night Cloudy with 4 to 10 cm of snow. 50 km/h south ridgetop wind. Treeline temperature -3 \u00b0C. Tuesday Mostly cloudy with 2 to 4 cm of snow. 60 km/h northwest ridgetop wind. Treeline temperature -5 \u00b0C. Wednesday Mostly sunny. 30 km/h southwest ridgetop wind. Treeline temperature -4 \u00b0C. Thursday Mostly cloudy with 2 cm of snow. 40 km/h southwest ridgetop wind. Treeline temperature -6 \u00b0C. More details can be\u2026",
-    "avalanche": "Since last Friday, both explosive control and ski cutting have produced a few small (size 1) wind slabs in wind-loaded terrain features. Notably, one of these avalanches stepped down to the deeper, late-November weak layer. Whumpfing continues to be reported daily, indicating a persistent weak layer."
+    "highlights": "Watch for wind transport forming reactive slabs near ridgelines. Uncertainty exists around the reactivity of buried weak layers that exist in this region.",
+    "snowpack": "Winds continue to redistribute 5-15 cm of recent snow into wind loaded features on north and east facing slopes. A weak layer of either surface hoar, or facets and a crust from late November sits 30 to 70 cm deep. Average snowpack depths at treeline ranges from 40 to 80 cm.",
+    "weather": "Tuesday Night Mostly clear skies. 30 km/h west ridgetop wind. Treeline temperature -7 \u00b0C. Wednesday Mix of sun and clouds. 40 km/h south ridgetop wind. Treeline temperature -6 \u00b0C. Thursday Mostly cloudy. 1 to 2 cm of snow. 40 km/h southwest ridgetop wind. Treeline temperature -6 \u00b0C. Friday Mostly cloudy. 2 to 10 cm of snow. 60 km/h southwest ridgetop wind. Treeline temperature -5 \u00b0C. More details can be found in the\u2026",
+    "avalanche": "Last reported avalanches were on Friday and Saturday, with explosive control and ski cutting producing size 1 wind slabs. Notably, one of these avalanches stepped down to the deeper, late-November weak layer. Whumpfing continues to be reported, indicating a persistent weak layer."
    },
    "resort": {
-    "new24": 5,
-    "new7d": 38,
-    "base": 88,
-    "season": 117,
-    "updated": "December 15, 2026",
+    "new24": 4,
+    "new7d": 34,
+    "base": 92,
+    "season": 121,
+    "updated": "December 16, 2026",
     "status": "ok"
    },
-   "agreement": "close",
-   "agreement_note": "7-day: resort 38 cm new vs station +22 cm depth"
+   "agreement": "resort_higher",
+   "agreement_note": "7-day: resort 34 cm new vs station +9 cm depth"
   },
   {
    "id": "sunpeaks",
@@ -619,14 +624,14 @@
      "elev": 1840.0,
      "dist_km": 81,
      "depth": 70,
-     "swe": 209,
-     "swe_d24": 6,
-     "swe_d7": 51,
-     "time": "2026-12-15T11:00:00+00:00",
-     "temp": -4.0,
-     "age_h": 0.6,
+     "swe": 208,
+     "swe_d24": 0,
+     "swe_d7": 45,
+     "time": "2026-12-16T06:00:00+00:00",
+     "temp": -8.1,
+     "age_h": 1.1,
      "d24": 0,
-     "d7": 18,
+     "d7": 15,
      "daily": {
       "2026-10-01": 0,
       "2026-10-02": 0,
@@ -703,7 +708,8 @@
       "2026-12-12": 66,
       "2026-12-13": 68,
       "2026-12-14": 71,
-      "2026-12-15": 70
+      "2026-12-15": 71,
+      "2026-12-16": 70
      }
     },
     {
@@ -711,15 +717,15 @@
      "name": "Deadman River",
      "elev": 1460.0,
      "dist_km": 56,
-     "depth": 19,
-     "swe": 34,
-     "swe_d24": 2,
-     "swe_d7": 21,
-     "time": "2026-12-15T09:00:00+00:00",
-     "temp": -2.0,
-     "age_h": 2.6,
-     "d24": 3,
-     "d7": 12,
+     "depth": 21,
+     "swe": 40,
+     "swe_d24": 7,
+     "swe_d7": 27,
+     "time": "2026-12-16T05:00:00+00:00",
+     "temp": -7.3,
+     "age_h": 2.1,
+     "d24": 1,
+     "d7": 17,
      "daily": {
       "2026-10-01": 0,
       "2026-10-02": 0,
@@ -796,7 +802,8 @@
       "2026-12-12": 15,
       "2026-12-13": 15,
       "2026-12-14": 20,
-      "2026-12-15": 19
+      "2026-12-15": 21,
+      "2026-12-16": 21
      }
     }
    ],
@@ -804,27 +811,27 @@
     "status": "ok",
     "region": "Clearwater-North Okanagan-Rossland-Shuswap-South Okanagan",
     "region_note": null,
-    "url": "https://avalanche.ca/forecasts/496c69f8-6a01-407c-b73f-780f8e0ffd77_8f49a977bf38c41aaa4bdb0ae8124af7ab4c606a4747e9fd485bc20539d80db6",
+    "url": "https://avalanche.ca/forecasts/5fe523cb-c62d-400a-b0fa-6fbecb3817b3_8f49a977bf38c41aaa4bdb0ae8124af7ab4c606a4747e9fd485bc20539d80db6",
     "danger": {
      "alp": "2 - Moderate",
      "tln": "2 - Moderate",
      "btl": "1 - Low"
     },
     "no_rating": false,
-    "highlights": "Seek out sheltered, low angle terrain where you'll find the best and safest riding.",
-    "snowpack": "Light snowfall on Monday night will bury previously wind-affected surfaces. At upper elevations, primarily southerly winds will likely redistribute this new snow, scouring windward terrain and loading leeward features. A weak layer of either surface hoar or facets and a crust (buried in late November) exists 30 to 70 cm down from the surface. The average snowpack depth at treeline ranges from 40 to 80 cm.",
-    "weather": "Monday Night Cloudy with 4 to 10 cm of snow. 50 km/h south ridgetop wind. Treeline temperature -3 \u00b0C. Tuesday Mostly cloudy with 2 to 4 cm of snow. 60 km/h northwest ridgetop wind. Treeline temperature -5 \u00b0C. Wednesday Mostly sunny. 30 km/h southwest ridgetop wind. Treeline temperature -4 \u00b0C. Thursday Mostly cloudy with 2 cm of snow. 40 km/h southwest ridgetop wind. Treeline temperature -6 \u00b0C. More details can be\u2026",
-    "avalanche": "Since last Friday, both explosive control and ski cutting have produced a few small (size 1) wind slabs in wind-loaded terrain features. Notably, one of these avalanches stepped down to the deeper, late-November weak layer. Whumpfing continues to be reported daily, indicating a persistent weak layer."
+    "highlights": "Watch for wind transport forming reactive slabs near ridgelines. Uncertainty exists around the reactivity of buried weak layers that exist in this region.",
+    "snowpack": "Winds continue to redistribute 5-15 cm of recent snow into wind loaded features on north and east facing slopes. A weak layer of either surface hoar, or facets and a crust from late November sits 30 to 70 cm deep. Average snowpack depths at treeline ranges from 40 to 80 cm.",
+    "weather": "Tuesday Night Mostly clear skies. 30 km/h west ridgetop wind. Treeline temperature -7 \u00b0C. Wednesday Mix of sun and clouds. 40 km/h south ridgetop wind. Treeline temperature -6 \u00b0C. Thursday Mostly cloudy. 1 to 2 cm of snow. 40 km/h southwest ridgetop wind. Treeline temperature -6 \u00b0C. Friday Mostly cloudy. 2 to 10 cm of snow. 60 km/h southwest ridgetop wind. Treeline temperature -5 \u00b0C. More details can be found in the\u2026",
+    "avalanche": "Last reported avalanches were on Friday and Saturday, with explosive control and ski cutting producing size 1 wind slabs. Notably, one of these avalanches stepped down to the deeper, late-November weak layer. Whumpfing continues to be reported, indicating a persistent weak layer."
    },
    "resort": {
-    "new24": 3,
+    "new24": 5,
     "new48": 5,
     "new7d": 19,
-    "base": 82,
+    "base": 85,
     "status": "ok"
    },
    "agreement": "close",
-   "agreement_note": "7-day: resort 19 cm new vs station +18 cm depth"
+   "agreement_note": "7-day: resort 19 cm new vs station +15 cm depth"
   },
   {
    "id": "fernie",
@@ -845,15 +852,15 @@
      "name": "Morrissey Ridge",
      "elev": 1860.0,
      "dist_km": 8,
-     "depth": 41,
-     "swe": 108,
-     "swe_d24": 2,
-     "swe_d7": 31,
-     "time": "2026-12-15T11:00:00+00:00",
-     "temp": -1.9,
-     "age_h": 0.6,
-     "d24": 0,
-     "d7": 11,
+     "depth": 50,
+     "swe": 119,
+     "swe_d24": 13,
+     "swe_d7": 28,
+     "time": "2026-12-16T06:00:00+00:00",
+     "temp": -8.3,
+     "age_h": 1.1,
+     "d24": 10,
+     "d7": 9,
      "daily": {
       "2026-10-01": 0,
       "2026-10-02": 0,
@@ -930,7 +937,8 @@
       "2026-12-12": 42,
       "2026-12-13": 42,
       "2026-12-14": 41,
-      "2026-12-15": 41
+      "2026-12-15": 51,
+      "2026-12-16": 50
      }
     },
     {
@@ -938,15 +946,15 @@
      "name": "Moyie Mountain",
      "elev": 1835.0,
      "dist_km": 55,
-     "depth": 34,
-     "swe": 81,
-     "swe_d24": 1,
-     "swe_d7": 36,
-     "time": "2026-12-15T10:00:00+00:00",
-     "temp": -2.5,
-     "age_h": 1.6,
-     "d24": -2,
-     "d7": 15,
+     "depth": 37,
+     "swe": 90,
+     "swe_d24": 10,
+     "swe_d7": 24,
+     "time": "2026-12-16T05:00:00+00:00",
+     "temp": -9.2,
+     "age_h": 2.1,
+     "d24": 3,
+     "d7": 0,
      "daily": {
       "2026-10-01": 0,
       "2026-10-02": 0,
@@ -1023,7 +1031,8 @@
       "2026-12-12": 32,
       "2026-12-13": 37,
       "2026-12-14": 35,
-      "2026-12-15": 34
+      "2026-12-15": 38,
+      "2026-12-16": 37
      }
     }
    ],
@@ -1031,46 +1040,46 @@
     "status": "ok",
     "region": "Flathead-Lizard",
     "region_note": null,
-    "url": "https://avalanche.ca/forecasts/64081031-9d7c-4403-a225-645a79166446_6fac60cd5ac4a045fcd025cf062ad403b7be1a1c55e440417fd47428f2d046d4",
+    "url": "https://avalanche.ca/forecasts/06b8ff20-7d8d-4bbe-af7a-79ac689da8f8_6fac60cd5ac4a045fcd025cf062ad403b7be1a1c55e440417fd47428f2d046d4",
     "danger": {
      "alp": "3 - Considerable",
-     "tln": "3 - Considerable",
-     "btl": "2 - Moderate"
+     "tln": "2 - Moderate",
+     "btl": "1 - Low"
     },
     "no_rating": false,
-    "highlights": "Fresh storm slabs will be reactive on Tuesday. Allow some extra margins for uncertainty about weaknesses in the snowpack in the alpine, as well as newly hidden obstacles down low.",
-    "snowpack": "15 to 25 cm of new snow falls over a generally shallow, weak snowpack. A melt-freeze crust, buried 10 to 30 cm deep, extends up to 1700 m. Where thick enough, this crust may help bridge underlying weaknesses. A layer of surface hoar may exist around 40 cm deep in parts of the region, sheltered areas in the Flathead are most suspect. The mid and lower snowpack is characterized by loose faceted grains and buried\u2026",
-    "weather": "Monday Night Cloudy with flurries. 2 to 4 cm of new snow. 70 km/h southwest ridgetop wind. Treeline temperature -3 \u00b0C. Freezing level valley bottom. Tuesday Cloudy with snow. 15 to 25 cm of new snow. 50 km/h west ridgetop wind. Treeline temperature -3 \u00b0C. Freezing level 1400 m, snow level valley bottom. Wednesday Sunny. 40 km/h west ridgetop wind. Treeline temperature -5 \u00b0C. Thursday Partly cloudy with flurries. 0\u2026",
-    "avalanche": "Last week there were a few storm slabs reported in the Lizard range, the most recent was on Friday, a size 2 on an east aspect in the alpine. Lots of trip reports have described signs of instability like whumphing and cracking as well as moderate snowpack tests producing results near the ground . Looking forward, storm slab avalanches can be expected in the new snow ."
+    "highlights": "Storm slabs likely remain triggerable by riders. Watch for hidden obstacles down low.",
+    "snowpack": "20 to 30 cm of recent snow sits over a generally shallow, weak snowpack characterized by loose faceted grains and buried melt-freeze crusts. Treeline snow depth is around 50 to 70 cm with many shallowly buried hazards like rocks and stumps.",
+    "weather": "Tuesday Night Clear skies. 40 km/h west ridgetop wind. Treeline temperature -7 \u00b0C. Freezing level 1100 m. Wednesday Mix of sun and clouds. 40 km/h west ridgetop wind. Treeline temperature -8 \u00b0C. Thursday Mix of sun and clouds. 50 km/h west ridgetop wind. Treeline temperature -8 \u00b0C. Friday Mostly cloudy with snow. 4 to 5 cm of new snow. 60 km/h southwest ridgetop wind. Treeline temperature -4 \u00b0C. More details can be\u2026",
+    "avalanche": "On Tuesday, natural and explosive-triggered storm slab avalanches size 1.5 to 2 were observed on north to east aspects at upper elevations."
    },
    "resort": {
-    "new24": 24,
-    "new48": 8,
-    "new7d": 43,
-    "base": 62,
-    "season": 156,
-    "updated": "Dec 14, 2026",
+    "new24": 7,
+    "new48": 10,
+    "new7d": 50,
+    "base": 66,
+    "season": 158,
+    "updated": "Dec 15, 2026",
     "status": "ok"
    },
    "agreement": "resort_higher",
-   "agreement_note": "7-day: resort 43 cm new vs station +11 cm depth"
+   "agreement_note": "7-day: resort 50 cm new vs station +9 cm depth"
   }
  ],
  "health": [
   {
    "source": "BC snow stations (SD)",
    "ok": true,
-   "note": "135 stations"
+   "note": "137 stations"
   },
   {
    "source": "BC snow stations (SW)",
    "ok": true,
-   "note": "113 stations"
+   "note": "115 stations"
   },
   {
    "source": "BC snow stations (TA)",
    "ok": true,
-   "note": "154 stations"
+   "note": "156 stations"
   },
   {
    "source": "Avalanche Canada forecasts",
