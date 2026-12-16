@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-16T07:05:36.402695+00:00",
+ "generated": "2026-12-16T22:16:21.949770+00:00",
  "resorts": [
   {
    "id": "revelstoke",
    "resort": {
-    "new24": 10,
-    "new48": 20,
-    "new7d": 70,
-    "base": 114,
-    "season": 297
+    "new24": 0,
+    "new48": 15,
+    "new7d": 58,
+    "base": 111,
+    "season": 298
    },
    "stations": [
     {
@@ -20,9 +20,9 @@
     },
     {
      "id": "1F04P",
-     "depth": 105,
-     "d24": 5,
-     "d7": 21,
+     "depth": 101,
+     "d24": -5,
+     "d7": 12,
      "swe": 294
     }
    ]
@@ -30,104 +30,104 @@
   {
    "id": "whistler",
    "resort": {
-    "new24": 16,
-    "new48": 17,
-    "new7d": 54,
+    "new24": 0,
+    "new48": 16,
+    "new7d": 51,
     "base": 138,
     "season": 237
    },
    "stations": [
     {
      "id": "1D06P",
-     "depth": 171,
-     "d24": 15,
-     "d7": 49,
-     "swe": 406
+     "depth": 166,
+     "d24": -8,
+     "d7": 44,
+     "swe": 407
     },
     {
      "id": "3A20P",
      "depth": 21,
      "d24": 0,
-     "d7": 4,
-     "swe": 67
+     "d7": -7,
+     "swe": 65
     }
    ]
   },
   {
    "id": "bigwhite",
    "resort": {
-    "new24": 4,
-    "new7d": 34,
-    "base": 92,
-    "season": 121,
+    "new24": 2,
+    "new7d": 31,
+    "base": 91,
+    "season": 122,
     "updated": "December 16, 2026"
    },
    "stations": [
     {
      "id": "2F05P",
-     "depth": 48,
-     "d24": -2,
-     "d7": 9,
-     "swe": 80
+     "depth": 52,
+     "d24": 0,
+     "d7": 17,
+     "swe": 82
     },
     {
      "id": "2E07P",
      "depth": 66,
-     "d24": 4,
-     "d7": 17,
-     "swe": 135
+     "d24": -1,
+     "d7": 16,
+     "swe": 132
     }
    ]
   },
   {
    "id": "sunpeaks",
    "resort": {
-    "new24": 5,
+    "new24": 0,
     "new48": 5,
-    "new7d": 19,
-    "base": 85
+    "new7d": 18,
+    "base": 84
    },
    "stations": [
     {
      "id": "2F10P",
-     "depth": 70,
-     "d24": 0,
-     "d7": 15,
-     "swe": 208
+     "depth": 69,
+     "d24": -2,
+     "d7": 5,
+     "swe": 210
     },
     {
      "id": "1C32P",
      "depth": 21,
-     "d24": 1,
-     "d7": 17,
-     "swe": 40
+     "d24": -1,
+     "d7": 13,
+     "swe": 39
     }
    ]
   },
   {
    "id": "fernie",
    "resort": {
-    "new24": 7,
-    "new48": 10,
-    "new7d": 50,
-    "base": 66,
-    "season": 158,
-    "updated": "Dec 15, 2026"
+    "new24": 11,
+    "new48": 18,
+    "new7d": 36,
+    "base": 76,
+    "season": 169,
+    "updated": "Dec 16, 2026"
    },
    "stations": [
     {
      "id": "2C09Q",
-     "depth": 50,
-     "d24": 10,
+     "depth": 48,
+     "d24": -2,
      "d7": 9,
      "swe": 119
     },
     {
      "id": "2C10P",
-     "depth": 37,
-     "d24": 3,
-     "d7": 0,
-     "swe": 90
+     "depth": 35,
+     "d24": -2,
+     "d7": 1,
+     "swe": 91
     }
    ]
   }
